@@ -3,7 +3,6 @@ Paprasta, bet praktiška prog., kuri įrašo pikselių pozicijas, vėliau leidž
 
 ## 1. Reikalavimai
 
-1.Reikalavimai:
    ```bash
    pip install -r requirements.txt
    ```
