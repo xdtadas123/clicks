@@ -19,11 +19,11 @@ projektas/
 
 ## 3. Paleidimas
 
-**Įrašyti paspaudimus** į `clicks.txt`:
+**Paspaudimų įrašimas** į `clicks.txt`:
 ```bash
 python log_clicks.py
 ```
-Paspausk `Esc`, kad sustabdytum.
+`Esc` įrašimo sustabdymui.
 
 **Atkurti paspaudimus** iš `clicks.txt`:
 ```bash
